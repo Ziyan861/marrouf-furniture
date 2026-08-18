@@ -38,12 +38,20 @@ Nothing to compile, so it goes live as-is — drag the folder onto
 - Business name, Arabic name, tagline ("Furniture for life"), and "since 1992" story
 - Logo (profile picture) — navy badge, used as `assets/img/logo-mark.png` + favicons
 - Color palette — deep navy + gold, sampled from the logo
-- 7 real product/lifestyle photos from recent posts, placed across the hero, category
-  tiles, Instagram strip and 5 product cards (wardrobe, dining table, bookcase, TV unit,
+- 7 real product/lifestyle photos from recent posts, placed across the category tiles,
+  Instagram strip and 5 product cards (wardrobe, dining table, bookcase, TV unit,
   accessory cabinet)
 - Product categories, taken from the Instagram highlight reels: Wardrobes, Doors, Shoe
   Cabinets, Bookcases, TV Units, Accessory Cabinets, Beds, Coffee Tables, Kitchens
 - Follower count (45k+)
+
+**Still a stock photo:**
+- **Hero background** — the real Instagram photos are all phone snapshots (visible
+  watermark, showroom clutter, inconsistent lighting), which read as cluttered at
+  full-bleed hero size. It currently uses the same tasteful Unsplash craftsmanship
+  photo the original template shipped with (`assets/js/main.js` → `hero.jpg` 404s,
+  falling through to the stock layer coded in `index.html`). Swap in a proper
+  wide/landscape lifestyle shot of Marrouf's own work here once one exists.
 
 **Placeholders that need the client's sign-off before this goes live:**
 - **WhatsApp number** — `SITE.whatsapp` in `assets/js/main.js` is a dummy number.
