@@ -1,0 +1,13 @@
+# Vercel
+.vercel
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS / editor cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
